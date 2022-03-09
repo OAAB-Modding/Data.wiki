@@ -1,11 +1,11 @@
 ## Armor
-* **Blue Bug** --- Ashlander set
-* **Dust Merchant** --- Armor for redoran merchants traversing the ashlands
-* **Green Bug** --- Ashlander set
-* **Imperial Battlemage** --- Armor for elite legion battlemages
-* **Sal-Amur Bonemold** --- Generic lighter bonemold
+* **Blue Bug** --- `AB_a_BugBlue*` --- Ashlander set
+* **Dust Merchant** --- `AB_a_Dust*` --- Armor for redoran merchants traversing the ashlands
+* **Green Bug** --- `AB_a_BugGreen*` --- Ashlander set
+* **Imperial Battlemage** --- `AB_a_ImpBm*` --- Armor for elite legion battlemages
+* **Sal-Amur Bonemold** --- `AB_a_BonemLight*` --- Generic lighter bonemold
 
 ## Potions
-* **Musa** --- Scuttle liquor, popular among ashlanders and velothi in particular
-* **Sillapi** --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
-* **Yamuz** --- Marshmerrow rum
+* **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
+* **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
+* **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
