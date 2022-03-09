@@ -30,7 +30,7 @@
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
 
 ## Miscellaneous
-* **Triune Coin** --- `AB_Misc_CoinTriune*` --- A pre-Armistice coin minted by the Tribunal-dominated Dunmer people.
+* **Triune Coin** --- `AB_Misc_CoinTriune*` --- A pre-Armistice coin minted by the Tribunal-dominated Dunmer people. No longer officially in circulation.
 
 ## Potions
 * **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
