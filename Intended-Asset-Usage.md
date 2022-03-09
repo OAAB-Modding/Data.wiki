@@ -1,4 +1,4 @@
-## Alchemy
+## Drink
 * **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
 * **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
 * **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
