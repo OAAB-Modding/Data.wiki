@@ -5,6 +5,9 @@
 * **Imperial Battlemage** --- `AB_a_ImpBm*` --- Armor for elite legion battlemages
 * **Sal-Amur Bonemold** --- `AB_a_BonemLight*` --- Generic lighter bonemold
 
+## Containers
+* **Dung Mound** --- `AB_r_DungMound` --- Guar dung. Used as fire fuel.
+
 ## Flora
 * **Blistering Fomentarius** --- `AB_f_Fomentarius*` --- Ashlands border areas (such as the foyada near Seyda Neen)
 * **Bloodgrass** --- `AB_f_Bloodgrass_01` --- Native to Oblivion. Deadlands and possibly other realms.
@@ -23,7 +26,7 @@
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
 * **Dung Cake** --- `AB_IngCrea_DungCake` --- Guar dung. Used as fire fuel.
 
-## Light
+## Lights
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
 
 ## Potions
