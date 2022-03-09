@@ -8,6 +8,7 @@
 ## Flora
 * **Blistering Fomentarius** --- `AB_f_Fomentarius*` --- Ashlands border areas (such as the foyada near Seyda Neen)
 * **Bloodgrass** --- `AB_f_Bloodgrass_01` --- Native to Oblivion. Deadlands and possibly other realms.
+* **Blue Kanet** --- `AB_f_BlueKanet*` --- Native to the Ascadian Isles.
 * **Cinderspark Lichen** --- `AB_f_CinderLichen*` --- Native to Magas Volar, a Daedric realm in Oblivion possibly associated with Mehrunes Dagon.
 * **Dustcap** --- `AB_f_Dustcap*` --- Native to the Ashlands.
 * **Glowing Muscaria** --- `AB_f_GlowingMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
