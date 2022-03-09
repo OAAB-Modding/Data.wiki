@@ -24,7 +24,6 @@
 
 ## Ingredients
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
-* **Dung Cake** --- `AB_IngCrea_DungCake` --- Guar dung. Used as fire fuel.
 
 ## Lights
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
