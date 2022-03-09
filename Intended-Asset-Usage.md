@@ -1,3 +1,8 @@
+## Alchemy
+* **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
+* **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
+* **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
+
 ## Armor
 * **Blue Bug** --- `AB_a_BugBlue*` --- Ashlander set
 * **Dust Merchant** --- `AB_a_Dust*` --- Armor for redoran merchants traversing the ashlands
@@ -7,8 +12,3 @@
 
 ## Light
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
-
-## Potions
-* **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
-* **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
-* **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
