@@ -5,6 +5,10 @@
 * **Imperial Battlemage** --- `AB_a_ImpBm*` --- Armor for elite legion battlemages
 * **Sal-Amur Bonemold** --- `AB_a_BonemLight*` --- Generic lighter bonemold
 
+## Flora
+* **Bloodgrass** --- `AB_f_Bloodgrass_01*` --- Native to Oblivion. Deadlands and possibly other realms.
+* **Planeriven Bloodgrass** --- `AB_f_Bloodgrass_02*` --- Native to Oblivion. This Bloodgrass plant has been warped by powerful energy.
+
 ## Light
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
 
