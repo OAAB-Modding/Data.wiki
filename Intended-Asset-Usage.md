@@ -29,6 +29,7 @@
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
 
 ## Miscellaneous
+* **Nine-holes Board** --- `AB_Misc_ComNineholes*` --- To be complete, a nine-holes game should have 3 red and 3 white pins. Goal is to get 3 in a row.
 * **Triune Coin** --- `AB_Misc_CoinTriune*` --- A pre-Armistice coin minted by the Tribunal-dominated Dunmer people. No longer officially in circulation.
 
 ## Potions
