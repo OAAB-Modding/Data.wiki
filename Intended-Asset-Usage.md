@@ -5,10 +5,10 @@
 * **Imperial Battlemage** --- `AB_a_ImpBm*` --- Armor for elite legion battlemages
 * **Sal-Amur Bonemold** --- `AB_a_BonemLight*` --- Generic lighter bonemold
 
+## Light
+* **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
+
 ## Potions
 * **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
 * **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
 * **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
-
-## Light
-* **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
