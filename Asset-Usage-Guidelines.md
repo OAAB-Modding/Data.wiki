@@ -22,6 +22,9 @@
 * **Veiled Urnula** --- `AB_f_Urnula*` --- Ashlands border areas (such as the foyada near Seyda Neen)
 * **Vicious Muscaria** --- `AB_f_ViciousMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
 
+## Furniture
+* **Dunmer Middle Class Furniture** --- `AB_Furn_DeMid` --- Intended to be used in places which are more well off than commoners (de_p) but not nobility (de_r). Examples include merchant homes and upper class taverns.
+
 ## Ingredients
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
 
