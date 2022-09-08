@@ -32,12 +32,14 @@
 * **Pomegranates** --- `AB_f_PomegranateTree*` --- Native to Molag Amur region.
 * **Veiled Urnula** --- `AB_f_Urnula*` --- Ashlands border areas (such as the foyada near Seyda Neen)
 * **Vicious Muscaria** --- `AB_f_ViciousMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
+* **Golden Reed** --- `AB_Flora_GoldReed*` --- Native to the Grazelands region.
 
 ## Furniture
 * **Dunmer Middle Class Furniture** --- `AB_Furn_DeMid*` --- Intended to be used in places which are more well off than commoners (de_p) but not nobility (de_r). Examples include merchant homes and upper class taverns.
 * **Enchanting Set: Soul Gem Infuser** --- `AB_Furn_EnchInfuser` --- this item is intended to be placed around enchanting focused areas. It's used in the soul gem crafting process and may have soul gems placed on top of it.
 * **Enchanting Set: Enchanting Table** --- `AB_Furn_EnchantMat` --- the player can interact with this to enable the enchanting menu (with a bonus). Scamptallow Candles or a Grim Lamp can be placed within 256 units to provide an enchanting bonus.
 * **Grinding Wheel** --- `AB_Furn_GrinderWheel` --- the player can interact with this to enable the repair menu.
+* **Vaermina's Realm** --- `AB_Furn_Vae*` --- intended for use in association with Vaermina and her realm of Quagmire.
 
 ## Ingredients
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
