@@ -7,6 +7,11 @@
 
 ## Containers
 * **Dung Mound** --- `AB_r_DungMound` --- Guar dung. Used as fire fuel.
+* **Telvanni Resin** --- `AB_o_TelResin` --- Intended to drip out of Telvanni objects which have the amber resin texture (e.g. `ex_t_tower_strght_lrg`). Can be used with the vanilla `Amber` light source.
+
+## Effects
+* **Dark Hole** --- `AB_Fx_DarkHole_a` --- Disables during the day. Meant to fill a gap which is alternately covered by `AB_Fx_LightHole_a`.
+* **Light Hole** --- `AB_Fx_LightHole_a` --- Disables during the night. Meant to fill a gap which is alternately covered by `AB_Fx_DarkHole_a`.
 
 ## Flora
 * **Blistering Fomentarius** --- `AB_f_Fomentarius*` --- Ashlands border areas (such as the foyada near Seyda Neen)
@@ -30,6 +35,9 @@
 
 ## Ingredients
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
+
+## Interior
+* **Magas Volar** --- `AB_In_MV` --- The Magas Volar (MV) set was originally intended for a unique Oblivion realm but is acceptable to use as a generic "pocket realm" tile set.
 
 ## Lights
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
