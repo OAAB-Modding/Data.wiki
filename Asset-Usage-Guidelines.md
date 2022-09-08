@@ -8,10 +8,16 @@
 ## Containers
 * **Dung Mound** --- `AB_r_DungMound` --- Guar dung. Used as fire fuel.
 * **Telvanni Resin** --- `AB_o_TelResin` --- Intended to drip out of Telvanni objects which have the amber resin texture (e.g. `ex_t_tower_strght_lrg`). Can be used with the vanilla `Amber` light source.
+* **Kwama Cocoon** --- `AB_r_KwamaCocoon*` --- Is a scrib cocoon which will emerge as a forager or grubber (juvenile worker) depending on the needs of the colony.
+* **Kwama Poison Cyst** --- `AB_r_KwamaPoisonCyst*` --- Can be placed on the surface of `AB_In_KwamaAcid*` objects.
+* **Ventworm** --- `AB_r_Ventworm*` --- Live near hot sulfur/brimstone/lava areas.
 
 ## Effects
 * **Dark Hole** --- `AB_Fx_DarkHole_a` --- Disables during the day. Meant to fill a gap which is alternately covered by `AB_Fx_LightHole_a`.
 * **Light Hole** --- `AB_Fx_LightHole_a` --- Disables during the night. Meant to fill a gap which is alternately covered by `AB_Fx_DarkHole_a`.
+
+## Exterior
+* **Infernace Set** --- `AB_Ex_Infernace*` --- This set is related to the fiery voidstreams where the Flame Atronachs are from. It's mainly intended to be used in realms of Oblivion or in locations affiliated with fire daedra.
 
 ## Flora
 * **Blistering Fomentarius** --- `AB_f_Fomentarius*` --- Ashlands border areas (such as the foyada near Seyda Neen)
@@ -37,10 +43,11 @@
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
 
 ## Interior
-* **Magas Volar** --- `AB_In_MV*` --- The Magas Volar (MV) set was originally intended for a unique Oblivion realm but is acceptable to use as a generic "pocket realm" tile set.
+* **Magas Volar Set** --- `AB_In_MV*` --- The Magas Volar (MV) set was originally intended for a unique Oblivion realm but is acceptable to use as a generic "pocket realm" tile set.
 
 ## Lights
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
+* **Grim Lamp** --- `AB_light_EnchOgrimOilLamp_200` --- Magical oil lamp fueled by "grim lard" from an Ogrim. Used by mages to enhance their enchantments.
 
 ## Miscellaneous
 * **Nine-holes Board** --- `AB_Misc_ComNineholes*` --- To be complete, a nine-holes game should have 3 red and 3 white pins. Goal is to get 3 in a row.
@@ -50,3 +57,8 @@
 * **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
 * **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
 * **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
+
+## Weapons
+* **Resin Staff** --- `AB_w_ResinStaff*` --- These staves are crafted with Telvanni resin at a `AB_Furn_StaffTable_a` Staff Enchanter.
+* **Climbing Pick** --- `AB_w_ToolClimbingPick*` --- The climbing picks are often used by egg miners to traverse kwama hives.
+* **Ebony Miner's Pick** --- `AB_w_ToolEbonyPick*` --- These expensive tools are used when someone needs to mine through volcanic rock.
