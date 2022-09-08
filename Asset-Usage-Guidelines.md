@@ -13,8 +13,9 @@
 * **Ventworm** --- `AB_r_Ventworm*` --- Live near hot sulfur/brimstone/lava areas.
 
 ## Effects
-* **Dark Hole** --- `AB_Fx_DarkHole_a` --- Disables during the day. Meant to fill a gap which is alternately covered by `AB_Fx_LightHole_a`.
+* **Dark Hole** --- `AB_Fx_DarkHole*` --- The activator disables during the day and is meant to fill a gap which is alternately covered by `AB_Fx_LightHole_a`.
 * **Light Hole** --- `AB_Fx_LightHole_a` --- Disables during the night. Meant to fill a gap which is alternately covered by `AB_Fx_DarkHole_a`.
+* **Crystal Flakes** --- `AB_Fx_CrystalFlakes` --- can be placed around crystals when you need some extra particle effects.
 
 ## Exterior
 * **Infernace Set** --- `AB_Ex_Infernace*` --- This set is related to the fiery voidstreams where the Flame Atronachs are from. It's mainly intended to be used in realms of Oblivion or in locations affiliated with fire daedra.
@@ -40,12 +41,14 @@
 * **Enchanting Set: Enchanting Table** --- `AB_Furn_EnchantMat` --- the player can interact with this to enable the enchanting menu (with a bonus). Scamptallow Candles or a Grim Lamp can be placed within 256 units to provide an enchanting bonus.
 * **Grinding Wheel** --- `AB_Furn_GrinderWheel` --- the player can interact with this to enable the repair menu.
 * **Vaermina's Realm** --- `AB_Furn_Vae*` --- intended for use in association with Vaermina and her realm of Quagmire.
+* **Climbing Pick** --- `AB_Furn_WepClimbingPick*` --- static version of the climbing pick weapon for rope to be attached to.
 
 ## Ingredients
 * **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
 
 ## Interior
 * **Magas Volar Set** --- `AB_In_MV*` --- The Magas Volar (MV) set was originally intended for a unique Oblivion realm but is acceptable to use as a generic "pocket realm" tile set.
+* **Altmer Ruin Set** --- `AB_In_Altruin*` --- This small set is used to portray the remnants of High Elf Wizard Towers on Vvardenfell.
 
 ## Lights
 * **Scamptallow Candles** --- `AB_light_Scamp*` --- Magical candles made from rendered scamp fat. Used by mages to enhance their enchantments.
