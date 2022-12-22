@@ -12,7 +12,7 @@
 |   |   | comedy |   |   |   |   |   |
 |   |   | poetry |   |   |   |   |   |
 |   |   | children |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |
+|   |   | theatre |   |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
