@@ -27,5 +27,5 @@ Meant to help show if the book is a current publication or comes from a previous
 * Niche - only owned by individuals or institutions with a particular interest in the subject (shows up rarely in random loot).
 * Rare - only found in specific locations (does not show up in random loot).
 ### Source
-OOG - From an Out Of Game developer text.
-original - Original text written by the Elder Scrolls community members.
+* OOG - From an Out Of Game developer text.
+* original - Original text written by the Elder Scrolls community members.
