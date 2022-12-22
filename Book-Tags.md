@@ -1,23 +1,23 @@
-| Usage | Date | Genre | Topic | Content | Rarity | Source | Author |
-| -- | -- | -- | -- | -- | -- | -- | -- |
-| com_ | current | religious | necromancy | heretical:imperial | popular | TES1 | R-Zero |
-| de_ | merethic era | religious:imperial | smithing | heretical:tribunal | niche | TES2 | Melchior Dahrk |
-| dwrv_ | first era | religious:tribunal | magic | outdated | rare | TES4 | Jac |
-|   | second era | fiction | alchemy | unreliable | unique | TES5 | Stuporstar |
-|   |   | history | daedra | lewd |   | TES:Battlespire |   |
-|   |   | lore | flora | humor |   | TES:Redguard |   |
-|   |   | spellbook | fauna |   |   | ESO |   |
-|   |   | poetry | dwemer |   |   | OOG |   |
-|   |   | children | dunmer |   |   | original  |   |
-|   |   | theatre | geography |   |   |   |   |
-|   |   | nonfiction | lycanthropy |   |   |   |   |
-|   |   |   | vampirism |   |   |   |   |
-|   |   |   | food |   |   |   |   |
-|   |   |   | redguard |   |   |   |   |
-|   |   |   | imperial |   |   |   |   |
-|   |   |   | bosmer |   |   |   |   |
-|   |   |   | khajiit |   |   |   |   |
-|   |   |   | akavir |   |   |   |   |
+| Usage | Date | Type | Genre | Topic | Content | Rarity | Source | Author |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| com_ | current | fiction | religious | necromancy | heretical:imperial | popular | TES1 | R-Zero |
+| de_ | merethic era | nonfiction | religious:imperial | smithing | heretical:tribunal | niche | TES2 | Melchior Dahrk |
+| dwrv_ | first era |   | religious:tribunal | magic | unreliable | rare | TES4 | Jac |
+|   | second era |   | history | alchemy | lewd | unique | TES5 | Stuporstar |
+|   |   |   | lore | daedra | humor |   | TES:Battlespire |   |
+|   |   |   | poetry | flora |   |   | TES:Redguard |   |
+|   |   |   | spellbook | fauna |   |   | ESO |   |
+|   |   |   | theatre | dwemer |   |   | OOG |   |
+|   |   |   | children | dunmer |   |   | original  |   |
+|   |   |   |   | geography |   |   |   |   |
+|   |   |   |   | lycanthropy |   |   |   |   |
+|   |   |   |   | vampirism |   |   |   |   |
+|   |   |   |   | food |   |   |   |   |
+|   |   |   |   | redguard |   |   |   |   |
+|   |   |   |   | imperial |   |   |   |   |
+|   |   |   |   | bosmer |   |   |   |   |
+|   |   |   |   | khajiit |   |   |   |   |
+|   |   |   |   | akavir |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
