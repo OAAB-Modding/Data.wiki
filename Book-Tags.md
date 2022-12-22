@@ -13,3 +13,9 @@
 |   |   | poetry |   |   |   |   |   |
 |   |   | children |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
+
+## Tag Descriptions
+### Usage
+Used in the same way as the set prefixes used by Bethesda.
+### Date
+Meant to help show if the book is a current publication or comes from a previous age.
