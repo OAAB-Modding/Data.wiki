@@ -1,4 +1,4 @@
-| Usage | Date | Type | Genre | Topic | Content | Rarity | Source | Author |
+| Usage | Date | Type | Genre | Subject | Content | Rarity | Source | Author |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | com_ | current | fiction | religious | necromancy | heretical:imperial | popular | TES1 | R-Zero |
 | de_ | merethic era | nonfiction | religious:imperial | smithing | heretical:tribunal | niche | TES2 | Melchior Dahrk |
