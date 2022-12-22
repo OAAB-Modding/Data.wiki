@@ -6,9 +6,9 @@
 |   | second era | religious:daedra | alchemy | unreliable | unique | TES5 | Stuporstar |
 |   |   | history | daedra | lewd |   | TES:Battlespire |   |
 |   |   | fiction | flora |   |   | TES:Redguard |   |
-|   |   | nonfiction | fauna |   |   | OOG |   |
-|   |   | manual | dwemer |   |   | original |   |
-|   |   | spellbook | dunmer |   |   |   |   |
+|   |   | nonfiction | fauna |   |   | ESO |   |
+|   |   | manual | dwemer |   |   | OOG |   |
+|   |   | spellbook | dunmer |   |   | original  |   |
 |   |   | comedy | geography |   |   |   |   |
 |   |   | poetry |   |   |   |   |   |
 |   |   | children |   |   |   |   |   |
