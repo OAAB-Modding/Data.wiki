@@ -14,6 +14,7 @@
 |   |   | children | vampirism |   |   |   |   |
 |   |   | theatre | food |   |   |   |   |
 |   |   | biography | redguard |   |   |   |   |
+|   |   |   | imperial |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
