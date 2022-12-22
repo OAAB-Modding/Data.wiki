@@ -13,7 +13,7 @@
 |   |   | poetry | lycanthropy |   |   |   |   |
 |   |   | children | vampirism |   |   |   |   |
 |   |   | theatre | food |   |   |   |   |
-|   |   |   | redguard |   |   |   |   |
+|   |   | folklore | redguard |   |   |   |   |
 |   |   |   | imperial |   |   |   |   |
 |   |   |   | bosmer |   |   |   |   |
 |   |   |   | khajiit |   |   |   |   |
