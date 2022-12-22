@@ -10,7 +10,7 @@
 |   |   | manual | dwemer |   |   | OOG |   |
 |   |   | spellbook | dunmer |   |   | original  |   |
 |   |   | comedy | geography |   |   |   |   |
-|   |   | poetry |   |   |   |   |   |
+|   |   | poetry | lycanthropy |   |   |   |   |
 |   |   | children |   |   |   |   |   |
 |   |   | theatre |   |   |   |   |   |
 
