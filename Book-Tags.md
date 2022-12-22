@@ -22,3 +22,10 @@ Meant to help show if the book is a current publication or comes from a previous
 * **Merethic Era** - High Elven wizard towers at Ald Redaynia, Bal Fell, Tel Aruhn, and Tel Mora are built. Dwemer Freeholds are constructed. High Velothi Culture thrives in Resdayn (may coincide with the construction of Strongholds and the propylon system). High Velothi Culture fails and splits into the Ashlander tribes and Great Houses.
 * **First Era** - Morrowind/Resdayn conquered by the First Empire of the Nords. The Nords are driven out of Morrowind. War of the First Council; Vvardenfell erupts. Dwemer disappear. Worship of the Tribunal begins. Second Empire declares war on Morrowind. Armistice is signed.
 * **Second Era** - Second Akaviri Invasion affects parts of Morrowind.
+### Rarity
+* Popular - can commonly be found all over including households (shows up in random loot).
+* Niche - only owned by individuals or institutions with a particular interest in the subject (shows up rarely in random loot).
+* Rare - only found in specific locations (does not show up in random loot).
+### Source
+OOG - From an Out Of Game developer text.
+original - Original text written by the Elder Scrolls community members.
