@@ -1,0 +1,15 @@
+| Usage | Date | Genre | Topic | Content | Rarity | Source | Author |
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| com_ | current | religious | necromancy | heretical:imperial | popular | TES1 | R-Zero |
+| de_ | first era | religious:imperial | smithing | heretical:tribunal | niche | TES2 | Melchior Dahrk |
+| dwrv_ | second era | religious:tribunal | magic | outdated | rare | TES4 | Jac |
+|   | third era | religious:daedra | alchemy | unreliable | unique | TES5 | Stuporstar |
+|   |   | history | daedra | lewd |   | TES:Battlespire |   |
+|   |   | fiction | flora |   |   | TES:Redguard |   |
+|   |   | nonfiction | fauna |   |   | OOG |   |
+|   |   | manual | dwemer |   |   | original |   |
+|   |   | spellbook |   |   |   |   |   |
+|   |   | comedy |   |   |   |   |   |
+|   |   | poetry |   |   |   |   |   |
+|   |   | children |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |
