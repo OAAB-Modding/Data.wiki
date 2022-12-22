@@ -28,4 +28,4 @@ Meant to help show if the book is a current publication or comes from a previous
 * Rare - only found in specific locations (does not show up in random loot).
 ### Source
 * OOG - From an Out Of Game developer text.
-* original - Original text written by the Elder Scrolls community members.
+* original - Original text written by The Elder Scrolls community members.
