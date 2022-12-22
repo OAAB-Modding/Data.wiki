@@ -17,6 +17,7 @@
 |   |   |   | imperial |   |   |   |   |
 |   |   |   | bosmer |   |   |   |   |
 |   |   |   | khajiit |   |   |   |   |
+|   |   |   | akavir |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
