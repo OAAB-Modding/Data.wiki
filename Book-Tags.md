@@ -16,6 +16,7 @@
 |   |   | biography | redguard |   |   |   |   |
 |   |   |   | imperial |   |   |   |   |
 |   |   |   | bosmer |   |   |   |   |
+|   |   |   | khajiit |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
