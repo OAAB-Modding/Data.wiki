@@ -11,7 +11,7 @@
 |   |   | spellbook | dunmer |   |   | original  |   |
 |   |   | comedy | geography |   |   |   |   |
 |   |   | poetry | lycanthropy |   |   |   |   |
-|   |   | children |   |   |   |   |   |
+|   |   | children | vampirism |   |   |   |   |
 |   |   | theatre |   |   |   |   |   |
 
 ## Tag Descriptions
