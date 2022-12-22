@@ -4,7 +4,7 @@
 | de_ | merethic era | religious:imperial | smithing | heretical:tribunal | niche | TES2 | Melchior Dahrk |
 | dwrv_ | first era | religious:tribunal | magic | outdated | rare | TES4 | Jac |
 |   | second era | religious:daedra | alchemy | unreliable | unique | TES5 | Stuporstar |
-|   | third era | history | daedra | lewd |   | TES:Battlespire |   |
+|   |   | history | daedra | lewd |   | TES:Battlespire |   |
 |   |   | fiction | flora |   |   | TES:Redguard |   |
 |   |   | nonfiction | fauna |   |   | OOG |   |
 |   |   | manual | dwemer |   |   | original |   |
