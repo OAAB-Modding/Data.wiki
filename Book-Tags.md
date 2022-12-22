@@ -23,7 +23,7 @@ Meant to help show if the book is a current publication or comes from a previous
 * **First Era** - Morrowind/Resdayn conquered by the First Empire of the Nords. The Nords are driven out of Morrowind. War of the First Council; Vvardenfell erupts. Dwemer disappear. Worship of the Tribunal begins. Second Empire declares war on Morrowind. Armistice is signed.
 * **Second Era** - Second Akaviri Invasion affects parts of Morrowind.
 ### Rarity
-* Popular - can commonly be found all over including households (shows up in random loot).
+* Popular - can commonly be found all over, including households (shows up in random loot).
 * Niche - only owned by individuals or institutions with a particular interest in the subject (shows up rarely in random loot).
 * Rare - only found in specific locations (does not show up in random loot).
 ### Source
