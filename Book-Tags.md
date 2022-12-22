@@ -15,6 +15,7 @@
 |   |   | theatre | food |   |   |   |   |
 |   |   | biography | redguard |   |   |   |   |
 |   |   |   | imperial |   |   |   |   |
+|   |   |   | bosmer |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
