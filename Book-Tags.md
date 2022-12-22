@@ -5,12 +5,12 @@
 | dwrv_ | first era | religious:tribunal | magic | outdated | rare | TES4 | Jac |
 |   | second era | literature | alchemy | unreliable | unique | TES5 | Stuporstar |
 |   |   | history | daedra | lewd |   | TES:Battlespire |   |
-|   |   | lore | flora |   |   | TES:Redguard |   |
+|   |   | lore | flora | humor |   | TES:Redguard |   |
 |   |   | spellbook | fauna |   |   | ESO |   |
-|   |   | comedy | dwemer |   |   | OOG |   |
-|   |   | poetry | dunmer |   |   | original  |   |
-|   |   | children | geography |   |   |   |   |
-|   |   | theatre | lycanthropy |   |   |   |   |
+|   |   | poetry | dwemer |   |   | OOG |   |
+|   |   | children | dunmer |   |   | original  |   |
+|   |   | theatre | geography |   |   |   |   |
+|   |   |   | lycanthropy |   |   |   |   |
 |   |   |   | vampirism |   |   |   |   |
 |   |   |   | food |   |   |   |   |
 |   |   |   | redguard |   |   |   |   |
