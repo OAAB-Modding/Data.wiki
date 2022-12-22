@@ -13,6 +13,7 @@
 |   |   | poetry | lycanthropy |   |   |   |   |
 |   |   | children | vampirism |   |   |   |   |
 |   |   | theatre | food |   |   |   |   |
+|   |   |   | redguard |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
