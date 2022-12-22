@@ -9,7 +9,7 @@
 |   |   | nonfiction | fauna |   |   | OOG |   |
 |   |   | manual | dwemer |   |   | original |   |
 |   |   | spellbook | dunmer |   |   |   |   |
-|   |   | comedy |   |   |   |   |   |
+|   |   | comedy | geography |   |   |   |   |
 |   |   | poetry |   |   |   |   |   |
 |   |   | children |   |   |   |   |   |
 |   |   | theatre |   |   |   |   |   |
