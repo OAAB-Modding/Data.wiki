@@ -12,7 +12,7 @@
 |   |   | comedy | geography |   |   |   |   |
 |   |   | poetry | lycanthropy |   |   |   |   |
 |   |   | children | vampirism |   |   |   |   |
-|   |   | theatre |   |   |   |   |   |
+|   |   | theatre | food and drink |   |   |   |   |
 
 ## Tag Descriptions
 ### Usage
