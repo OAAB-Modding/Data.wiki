@@ -3,7 +3,7 @@
 | com_ | current | religious | necromancy | heretical:imperial | popular | TES1 | R-Zero |
 | de_ | merethic era | religious:imperial | smithing | heretical:tribunal | niche | TES2 | Melchior Dahrk |
 | dwrv_ | first era | religious:tribunal | magic | outdated | rare | TES4 | Jac |
-|   | second era | literature | alchemy | unreliable | unique | TES5 | Stuporstar |
+|   | second era | narrative | alchemy | unreliable | unique | TES5 | Stuporstar |
 |   |   | history | daedra | lewd |   | TES:Battlespire |   |
 |   |   | lore | flora | humor |   | TES:Redguard |   |
 |   |   | spellbook | fauna |   |   | ESO |   |
