@@ -117,7 +117,7 @@
 	
 ## SPEL
 `AB_(OBJECT TYPE)_Set-Name-Descriptor(s)-#_(SPELL SOURCE)`
-* 	OBJECT TYPE: ab (ability), cu (curse), pwr (power), sp (spell), trap (trap)
+* 	OBJECT TYPE: ab (ability), cu (curse), dis (disease), pwr (power), sp (spell), trap (trap)
 * 	SPELL SOURCE: a special suffix which can optionally be used to denote the spell source. Useful for example to show when a spell is used by a daedra (_Dae) or creature (_Fau) so that you don't give it to NPCs.
 * 	EXAMPLES: AB_ab_EnchantBonus, AB_sp_Poisonbite_Fau, ABtv_trap_Blind
 	
