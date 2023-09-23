@@ -93,8 +93,8 @@
 	
 ## MISC
 `AB_(OBJECT TYPE)_Set-Name-Descriptor(s)-#`
-* 	OBJECT TYPE: Misc, Key
-* 	EXAMPLES: AB_Misc_BkRuinedFolio, AB_Misc_ComPewterBowl01, ABtv_Key_AryonKeyring
+* 	OBJECT TYPE: Key, Misc, Mus
+* 	EXAMPLES: AB_Misc_BkRuinedFolio, AB_Misc_ComPewterBowl01, ABtv_Key_AryonKeyring, AB_Mus_DeLyre
 	
 ## NPC_
 `AB_Set-Name-Descriptor(s)-#`
