@@ -11,7 +11,7 @@
 	
 ## ALCH
 `AB_(OBJECT TYPE)_Set-Name-Descriptor(s)-#_sp`
-* 	OBJECT TYPE: alc (generic use), dri (drinks), pot (potions), eff (magic effects for scripts)
+* 	OBJECT TYPE: alc (generic use), dri (drinks), pot (potions), food (foods), eff (magic effects for scripts)
 * 	"sp" suffix: Used to denote spoiled potions
 * 	EXAMPLES: AB_food_SaltricePorridge, AB_dri_Musa, ABtv_pot_DragonsBlood
 	
