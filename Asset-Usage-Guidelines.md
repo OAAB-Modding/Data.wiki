@@ -26,13 +26,13 @@
 * **Blue Kanet** --- `AB_f_BlueKanet*` --- Native to the Ascadian Isles.
 * **Cinderspark Lichen** --- `AB_f_CinderLichen*` --- Native to Magas Volar, a Daedric realm in Oblivion possibly associated with Mehrunes Dagon.
 * **Dustcap** --- `AB_f_Dustcap*` --- Native to the Ashlands.
-* **Glowing Muscaria** --- `AB_f_GlowingMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
+* **Glowing Chanterelle** --- `AB_f_GlowingMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
 * **Harrada** --- `AB_f_Harrada_01*` --- Native to Oblivion. Deadlands and possibly other realms.
 * **Planeriven Bloodgrass** --- `AB_f_Bloodgrass_02` --- Native to Oblivion. Deadlands and possibly other realms. This plant has been warped by portal magic and may be found near Daedric portals.
 * **Planeriven Harrada** --- `AB_f_Harrada_02` --- Native to Oblivion. Deadlands and possibly other realms. This plant has been warped by portal magic and may be found near Daedric portals.
 * **Pomegranates** --- `AB_f_PomegranateTree*` --- Native to Molag Amur region.
 * **Veiled Urnula** --- `AB_f_Urnula*` --- Ashlands border areas (such as the foyada near Seyda Neen)
-* **Vicious Muscaria** --- `AB_f_ViciousMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
+* **Vicious Chanterelle** --- `AB_f_ViciousMuscaria*` --- Native to Azura's Coast and Sheogorad regions.
 * **Golden Reed** --- `AB_Flora_GoldReed*` --- Native to the Grazelands region.
 
 ## Furniture
@@ -44,7 +44,7 @@
 * **Climbing Pick** --- `AB_Furn_WepClimbingPick*` --- static version of the climbing pick weapon for rope to be attached to.
 
 ## Ingredients
-* **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food.
+* **Slaughterfish Meat** --- `AB_IngCrea_SfMeat_01` --- "The meat of the slaughterfish is meally and noisome..." this is not generally used as food. Acceptable for very poor people and possibly as fish bait.
 
 ## Interior
 * **Magas Volar Set** --- `AB_In_MV*` --- The Magas Volar (MV) set was originally intended for a unique Oblivion realm but is acceptable to use as a generic "pocket realm" tile set.
