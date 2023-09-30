@@ -61,7 +61,7 @@
 ## Potions
 * **Musa** --- `AB_dri_Musa` --- Scuttle liquor, popular among ashlanders and velothi in particular
 * **Sillapi** --- `AB_dri_Sillapi` --- Egg miner drink, sometimes used as a medicine as it can dull the pain and induce tranquil sleep; brewed from various kwama products, often right in the mines
-* **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum
+* **Yamuz** --- `AB_dri_Yamuz` --- Marshmerrow rum, made from byproducts left after harvesting the plant's stalk and scraping out the marshmerrow pulp. Strong, sweet and cheap drink favored by farmers.
 
 ## Weapons
 * **Resin Staff** --- `AB_w_ResinStaff*` --- These staves are crafted with Telvanni resin at a `AB_Furn_StaffTable_a` Staff Enchanter.
